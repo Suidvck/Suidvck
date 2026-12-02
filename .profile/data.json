@@ -1,21 +1,21 @@
 {
- "key": "18c5f8fb",
+ "key": "50951193",
  "stars": 1,
- "contributions": 37,
- "repos": 3,
+ "contributions": 43,
+ "repos": 4,
  "followers": 1,
  "languages": [
+  [
+   "JavaScript",
+   577651
+  ],
   [
    "Kotlin",
    540143
   ],
   [
-   "JavaScript",
-   338011
-  ],
-  [
    "HTML",
-   25488
+   166722
   ],
   [
    "CSS",
@@ -111,16 +111,20 @@
    {
     "c": 0,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 2
  },
  "pins": [
@@ -157,6 +161,15 @@
     "kotlin",
     "webview"
    ]
+  },
+  {
+   "name": "Meow-Warrior",
+   "url": "https://github.com/Suidvck/Meow-Warrior",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
   },
   {
    "name": "stomach-ar-viewer",
