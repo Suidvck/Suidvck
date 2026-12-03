@@ -1,13 +1,13 @@
 {
- "key": "50951193",
+ "key": "aba27e49",
  "stars": 1,
- "contributions": 43,
+ "contributions": 51,
  "repos": 4,
  "followers": 1,
  "languages": [
   [
    "JavaScript",
-   577651
+   593825
   ],
   [
    "Kotlin",
@@ -15,7 +15,7 @@
   ],
   [
    "HTML",
-   166722
+   175211
   ],
   [
    "CSS",
@@ -114,11 +114,15 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 14,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
