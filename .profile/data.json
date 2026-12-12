@@ -1,13 +1,13 @@
 {
- "key": "d0461711",
+ "key": "ffba8d04",
  "stars": 1,
- "contributions": 66,
- "repos": 6,
+ "contributions": 69,
+ "repos": 8,
  "followers": 1,
  "languages": [
   [
    "C#",
-   2225204
+   2734031
   ],
   [
    "JavaScript",
@@ -136,15 +136,19 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 3
  },
  "pins": [
@@ -181,6 +185,24 @@
     "kotlin",
     "webview"
    ]
+  },
+  {
+   "name": "ThisCantBeReal-2026-12-11_14-31-41",
+   "url": "https://github.com/Suidvck/ThisCantBeReal-2026-12-11_14-31-41",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "MIND-GAME",
+   "url": "https://github.com/Suidvck/MIND-GAME",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
   },
   {
    "name": "IThinkIGotIt",
